@@ -55,7 +55,7 @@ export function all_icons() {
     box: new St.BoxLayout(),
     update: function(online) {
       actors.forEach((actor) => actor.destroy());
-      actors = online.map((streamer) => Icons.get_streamericon(streamer.login, "streamer-icon system-status-icon"));
+      actors = online.map((streamer) => Icons.get_streamericon(streamer.login, "streamer-icon topbar-streamer-icon"));
       actors.forEach((icon) => this.box.add_child(icon));
     },
     interval: function() { }
