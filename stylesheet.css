@@ -3,6 +3,12 @@
   width: 1.4em;
 }
 
+.topbar-streamer-icon {
+  width: 1.25em;
+  height: 1.25em;
+  margin: 4px;
+}
+
 .viewer-count, .uptime {
   text-align: right; /* I think this might not be implemented for St.Label yet */
 }
